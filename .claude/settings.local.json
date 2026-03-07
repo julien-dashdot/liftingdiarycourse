@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev)",
+      "Bash(npm install @clerk/nextjs@latest)",
+      "Bash(taskkill /PID 8376 /F)",
+      "Bash(cmd /c \"taskkill /PID 8376 /F\")",
+      "Bash(powershell -Command \"Stop-Process -Id 8376 -Force -ErrorAction SilentlyContinue; Write-Host ''done''\")",
+      "Bash(npm i drizzle-orm @neondatabase/serverless dotenv)",
+      "Bash(npm i -D drizzle-kit tsx)",
+      "Bash(npx shadcn@latest init)"
+    ]
+  }
+}
