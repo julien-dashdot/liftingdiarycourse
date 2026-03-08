@@ -8,7 +8,11 @@
       "Bash(powershell -Command \"Stop-Process -Id 8376 -Force -ErrorAction SilentlyContinue; Write-Host ''done''\")",
       "Bash(npm i drizzle-orm @neondatabase/serverless dotenv)",
       "Bash(npm i -D drizzle-kit tsx)",
-      "Bash(npx shadcn@latest init)"
+      "Bash(npx shadcn@latest init)",
+      "Bash(npx drizzle-kit push)",
+      "Bash(npx add-mcp https://mcp.neon.tech/mcp)",
+      "Bash(npx tsx -e \":*)",
+      "Bash(npx tsx src/db/seed.ts)"
     ]
   }
 }
